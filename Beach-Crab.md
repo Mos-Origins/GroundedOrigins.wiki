@@ -72,9 +72,9 @@ _OR_
 **Ability 1**: Value of 6 added to attack damage (default is 2)
 
 **Conditions**:
-- Must _**NOT**_ have item with `forge:tools` tag (or any tool/weapon) in mainhand slot
+- Must _**NOT**_ have item with `forge:tools` tag (in other words, any tool/weapon) in mainhand slot
 
 **Ability 2**: 50% less damage
 
 **Conditions**:
-- Must have item with `forge:tools` tag (or any tool/weapon) in mainhand slot
+- Must have item with `forge:tools` tag (in other words, any tool/weapon) in mainhand slot
