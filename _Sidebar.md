@@ -1,2 +1,3 @@
 Wiki
-[Home](https://github.com/mosharky/GroundedOrigins/wiki)
+
+* [Home](https://github.com/mosharky/GroundedOrigins/wiki)
