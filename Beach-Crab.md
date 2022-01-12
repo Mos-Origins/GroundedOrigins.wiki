@@ -6,7 +6,7 @@
 Crustaceans who like to rave, preferably on beaches.
 
 
-
+# Abilities:
 # **Home!**
 **Description**: _"Beach biomes provide you with immense strength and fortification. You feel weaker outside of beach biomes if you stay in them for too long."_
 
