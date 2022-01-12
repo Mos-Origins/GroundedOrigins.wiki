@@ -13,12 +13,12 @@ Crustaceans who like to rave, preferably on beaches.
 1 - Stacks Resistance II & Strength II effects for up to 2:30 mins
 
 **Conditions**:
-* Must be in biomes `minecraft:beach` or `minecraft:snowy_beach`
+- Must be in biomes `minecraft:beach` or `minecraft:snowy_beach`
 
 2 - Stacks Weakness I effect for up to 2:30 mins
 
 **Conditions**:
-* Must be **_outside_** of biomes `minecraft:beach` or `minecraft:snowy_beach` for over a minute
+- Must be **_outside_** of biomes `minecraft:beach` or `minecraft:snowy_beach` for over a minute
 
 ***
 
@@ -31,3 +31,9 @@ Crustaceans who like to rave, preferably on beaches.
 - Fully summoned after 49 seconds
 
 2 - Plays `grounded_origins:rave` sound
+
+**Conditions**:
+- Must be in biomes `minecraft:beach` or `minecraft:snowy_beach`
+
+**Key(s)**:
+- Secondary
