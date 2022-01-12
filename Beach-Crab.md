@@ -34,4 +34,8 @@ Crustaceans who like to rave, preferably on beaches.
 
 **Conditions**:
 - Must be in biomes `minecraft:beach` or `minecraft:snowy_beach`
-- Secondary key press
+
+**Key**: Secondary
+
+# **Krusty**
+**Description**: _"You are a bit shorter and much wider than a human. Your arms are 35% shorter than a human."_
