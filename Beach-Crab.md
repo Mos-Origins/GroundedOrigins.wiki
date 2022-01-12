@@ -18,7 +18,7 @@ Crustaceans who like to rave, preferably on beaches.
 2 - Stacks Weakness I effect for up to 2:30 mins
 
 **Conditions**:
-* Must be _outside_ of biomes `minecraft:beach` or `minecraft:snowy_beach` for over a minute
+* Must be **_outside_** of biomes `minecraft:beach` or `minecraft:snowy_beach` for over a minute
 
 
 
