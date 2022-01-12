@@ -34,6 +34,4 @@ Crustaceans who like to rave, preferably on beaches.
 
 **Conditions**:
 - Must be in biomes `minecraft:beach` or `minecraft:snowy_beach`
-
-**Key(s)**:
-- Secondary
+- Secondary key press
