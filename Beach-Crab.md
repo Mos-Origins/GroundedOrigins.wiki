@@ -27,6 +27,7 @@ Debuffs - Stacks Weakness I effect for up to 2:30 mins
 
 1 - Summons lingering Resistance IV effect
 - Duration of 2:43 mins
+- Cooldown of 20 mins
 - Radius of 10 blocks
 - Fully summoned after 49 seconds
 
