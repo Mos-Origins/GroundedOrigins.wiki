@@ -6,8 +6,8 @@
 Crustaceans who like to rave, preferably on beaches.
 
 
-# Abilities:
-# **Home!**
+# Abilities
+## **Home!**
 **Description**: _"Beach biomes provide you with immense strength and fortification. You feel weaker outside of beach biomes if you stay in them for too long."_
 
 1 - Stacks Resistance II & Strength II effects for up to 2:30 mins
@@ -22,7 +22,7 @@ Crustaceans who like to rave, preferably on beaches.
 
 
 
-# **Rave!**
+## **Rave!**
 **Description**: _"Play the song of your people, and rave for your valor!"_
 
 1 - Summons lingering Resistance IV effect
