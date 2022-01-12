@@ -1,2 +1,3 @@
-Welcome to the Grounded Origins wiki!
-Here you'll find a far more descriptive overview of all the new origins added by the mod.
+**Welcome to the Grounded Origins wiki!**
+
+This wiki is dedicated to a more descriptive look at all the Origins added by the mod.
