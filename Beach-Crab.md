@@ -2,7 +2,7 @@
 
 ***
 
-# **Description**
+# **Description/Overview**
 Crustaceans who like to rave, preferably on beaches.
 
 ***
@@ -20,13 +20,15 @@ Crustaceans who like to rave, preferably on beaches.
   - **Conditions**:
   - Must **_NOT_** be in "Beach" or "Snowy Beach" biomes
 
+
 ***
+
 
 # **Rave!**
 **Description**: _"Play the song of your people, and rave for your valor!"_
 
 **Ability 1**:
-- Summons lingering Resistance IV effect
+- Summons lingering Resistance IV effect above the block you stood on
 - Duration of 2:43 mins
 - Cooldown of 20 mins
 - Radius of 10 blocks
@@ -38,7 +40,9 @@ Crustaceans who like to rave, preferably on beaches.
   - Must be in "Beach" or "Snowy Beach" biomes
 - **Key**: Secondary
 
+
 ***
+
 
 # **Krusty**
 **Description**: _"You are a bit shorter and much wider than a human. Your arms are 35% shorter than a human."_
@@ -47,7 +51,9 @@ Crustaceans who like to rave, preferably on beaches.
 - Scale "model width" changed to 1.1 (2.2 blocks wide)
 - Scale "reach" changed to 0.65
 
+
 ***
+
 
 # **Legs n' Chelipeds**
 **Description**: _"Your legs move much faster when in water, and you deal additional damage when wet."_
@@ -64,7 +70,9 @@ Crustaceans who like to rave, preferably on beaches.
   - _OR_
   - Must be in rain
 
+
 ***
+
 
 # **Pincers**
 **Description**: _"Melee weapons are half as effective because you have pincers instead of hands. You deal more damage with your pincers."_
@@ -79,14 +87,18 @@ Crustaceans who like to rave, preferably on beaches.
   - **Conditions**:
   - Must have item with `forge:tools` tag (in other words, any tool/weapon) in mainhand slot
 
+
 ***
+
 
 # **Shell**
 **Description**: _"Your have a natural layer of armour."_
 
 Value of 6 added to armor (3 bars)
 
+
 ***
+
 
 # **Crustacean Gills**
 **Description**: _"You have a much higher oxygen capacity, but you require moisture to breathe. You lose your breathe in very hot climates, including the Nether. Four levels of Fire Protection will allow you to remain cool and maintain moisture."_
@@ -107,7 +119,9 @@ Value of 6 added to armor (3 bars)
   - Total Fire Protection must **_NOT_** be greater than or equal to 4
   - Must **_NOT_** be touching water
 
+
 ***
+
 
 # **Crawler**
 **Description**: _"You descend down to the water you until stand on and walk on its floor, but move quite fast while walking. You can occasionally muster the strength to swim for a brief period of time."_
@@ -128,14 +142,18 @@ Value of 6 added to armor (3 bars)
   - Must be touching water
 - **Key**: Primary
 
+
 ***
+
 
 # **Aqua Affinity**
 **Description**: _"You may break blocks underwater as others do on land."_
 
 - You can break blocks underwater as fast you would on land.
 
+
 ***
+
 
 # **Seagrass Appetite**
 **Description**: _"You find seagrass absolutely delicious!"_
@@ -144,7 +162,9 @@ Value of 6 added to armor (3 bars)
 - Provides 5 food (2.5 shanks)
 - Provides 0.6 saturation (6 shanks of saturation)
 
+
 ***
+
 
 # **Unwieldy**
 **Description**: _"The way your hands are formed provide no way of holding a shield upright."_
