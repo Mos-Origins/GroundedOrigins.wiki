@@ -9,6 +9,7 @@ Keep in mind that when a "scale" change is mentioned, the default Minecraft "sca
 This Origins mod was created with compatibility in mind. The Deer's "Forest Native" ability, for example, uses biome temperatures to detect a forest biome.
 
 Mod-pack authors can add to the tags I've created for further compatibility. You can easily do this using KubeJS or datapacks. Depending on the popularity of the mod, I may release KubeJS compatibility scripts in the future.
+
 **Item tags:**
 - `grounded_origins:deer/berry_foods`
   - Add more berry-related foods to this tag
