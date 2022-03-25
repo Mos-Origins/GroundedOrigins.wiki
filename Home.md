@@ -11,29 +11,29 @@ This Origins mod was created with compatibility in mind. The Deer's "Forest Nati
 Mod-pack authors can add to the tags I've created for further compatibility. You can easily do this using KubeJS or datapacks. Depending on the popularity of the mod, I may release KubeJS compatibility scripts in the future.
 
 **Item tags:**
-- `grounded_origins:deer/berry_foods`
+- ['grounded_origins:deer/berry_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/deer/berry_foods.json)
   - Add more berry-related foods to this tag
   - Used by the Deer origin
-- `grounded_origins:penguin/seafood`
+- ['grounded_origins:penguin/seafood'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/penguin/seafood.json)
   - Add more fish-related foods to this tag
   - Used by the Penguin origin
-- `grounded_origins:moth/fibrous_foods`
+- ['grounded_origins:moth/fibrous_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/moth/fibrous_foods.json)
   - Add more items or blocks that you think may be edible to a Moth
   - Used by the Moth origin
 
 **Block tags:**
-- `grounded_origins:moth/glowstone_lights`
+- ['grounded_origins:moth/glowstone_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/glowstone_lights.json)
   - Add more Glowstone lighting blocks to this tag
   - Used by the Moth origin
-- `grounded_origins:moth/lanterns`
+- ['grounded_origins:moth/lanterns'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/lanterns.json)
   - Add more Lantern lighting blocks to this tag
   - Used by the Moth origin
-- `grounded_origins:moth/pumpkin_lights`
+- ['grounded_origins:moth/pumpkin_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/pumpkin_lights.json)
   - Add more Pumpkin-related lighting blocks to this tag
   - Used by the Moth origin
-- `grounded_origins:moth/sea_lights`
+- ['grounded_origins:moth/sea_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/sea_lights.json)
   - Add more Sea-related lighting blocks to this tag
   - Used by the Moth origin
-- `grounded_origins:moth/soul_lights`
+- ['grounded_origins:moth/soul_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/soul_lights.json)
   - Add more Soul-related lighting blocks to this tag
   - Used by the Moth origin
