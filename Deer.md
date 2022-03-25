@@ -21,12 +21,12 @@ _"You can't digest any meat."_
 ***
 
 
-# **Forest Native**
+# [**Forest Native**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/forest_native.json)
 _"You were born in the land of bark and leaves. The serenity of your lands provides you with a swift step and a natural regenerative ability."_
 
 - You gain Speed I and Regeneration I
   - **Conditions:**
-  - Must be in `forest` biome category: `minecraft:birch_forest, minecraft:birch_forest_hills, minecraft:dark_forest, minecraft:dark_forest_hills, minecraft:flower_forest, minecraft:forest, minecraft:tall_birch_forest, minecraft:tall_birch_hills, minecraft:wooded_hills`
+  - Must be in `forest` biome category: `minecraft:birch_forest, minecraft:dark_forest, minecraft:flower_forest, minecraft:forest, minecraft:grove, minecraft:old_growth_birch_forest` 
   - _OR_
   - Must be in biome with temperature 0.6
   - _OR_
@@ -36,12 +36,12 @@ _"You were born in the land of bark and leaves. The serenity of your lands provi
 ***
 
 
-# **Berry Good**
+# [**Berry Good**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/berry_good.json)
 _"Berry-related foods and drinks provide addtional nourishment. Berry bushes are also much easier to maneuver."_
 
 **Ability 1:**
-- You gain 5 more food from Sweet Berries or foods with the `deer/berry_foods` tag
-- You gain 6 more saturation from Sweet Berries or foods with the `deer/berry_foods` tag
+- You gain 5 more food from Sweet Berries or foods with the ['grounded_origins:deer/berry_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/deer/berry_foods.json) tag
+- You gain 6 more saturation from Sweet Berries or foods with the ['grounded_origins:deer/berry_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/deer/berry_foods.json) tag
 
 **Ability 2:**
 - You're immune to a Berry Bushes' thorns 
@@ -50,7 +50,7 @@ _"Berry-related foods and drinks provide addtional nourishment. Berry bushes are
 ***
 
 
-# **Oh Deer!**
+# [**Oh Deer!**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/oh_deer.json)
 _"You can make a great escape when your vitality is low."_
 
 - You gain the Speed III effect
@@ -61,14 +61,14 @@ _"You can make a great escape when your vitality is low."_
 ***
 
 
-# **Lightweight**
+# [**Lightweight**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/lightweight.json)
 _"You have 8 hearts."_
 
 
 ***
 
 
-# **Springed Step**
+# [**Springed Step**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/springed_step.json)
 _"Your natural elasticity allows for a higher jump while taking longer strides."_
 
 You can jump a bit over two blocks while sprinting.
@@ -76,7 +76,7 @@ You can jump a bit over two blocks while sprinting.
 ***
 
 
-# **Hooved Grace**
+# [**Hooved Grace**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/hooved_grace.json)
 _"Your hooves absorb the trauma of any great fall."_
 
 - You take 50% less damage from:
