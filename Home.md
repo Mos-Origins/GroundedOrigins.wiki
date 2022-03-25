@@ -115,7 +115,7 @@ Tags are a vanilla-Minecraft concept. They're quite easy to understand, so this 
     ]
 }
 ```
-- `replace` is important here. It's asking if you want to replace everything in the tag and re-define it with new items or `values`. I wouldn't recommend settings it to true, as all we want to do is _add_ onto the tag, not replace it.
+- `replace` is important here. It's asking if you want to replace everything in the tag and re-define it with new items or `values`. I wouldn't recommend setting it to `true`, as all we want to do is _add_ onto the tag, not replace it.
 - `values` is an "array", or in simpler terms, a list, of all items within the tag. Since we're setting `replace` to false, we're adding new items into the list. We can ignore the items already in the list.
   - Notice that mod-added items need the Mod ID specified before the item, where as items added by Minecraft don't.
   - Items have to be in strings
