@@ -17,7 +17,7 @@ Mod-pack authors can add to the tags I've created for further compatibility. You
 - `grounded_origins:penguin/seafood`
   - Add more fish-related foods to this tag
   - Used by the Penguin origin
-- `grounded_origins:moth/edible`
+- `grounded_origins:moth/fibrous_foods`
   - Add more items or blocks that you think may be edible to a Moth
   - Used by the Moth origin
 
