@@ -7,7 +7,7 @@ _Crustaceans who like to rave, preferably on beaches._
 
 ***
 
-# **Home!**
+# [**Home!**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/home.json)
 _"Beach biomes provide you with immense strength and fortification. You feel weaker outside of beach biomes if you stay in them for too long."_
 
 **Ability 1**:
@@ -24,7 +24,7 @@ _"Beach biomes provide you with immense strength and fortification. You feel wea
 ***
 
 
-# **Rave!**
+# [**Rave!**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/rave.json)
 _"Play the song of your people, and rave for your valor!"_
 
 **Ability 1**:
@@ -44,7 +44,7 @@ _"Play the song of your people, and rave for your valor!"_
 ***
 
 
-# **Krusty**
+# [**Krusty**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/krusty.json)
 _"You are a bit shorter and much wider than a human. Your arms are 35% shorter than a human."_
 
 - Scale "height" changed to 0.8 (1.44 blocks high)
@@ -55,7 +55,7 @@ _"You are a bit shorter and much wider than a human. Your arms are 35% shorter t
 ***
 
 
-# **Legs n' Chelipeds**
+# [**Legs n' Chelipeds**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/legs_n_chelipeds.json)
 _"Your legs move much faster when in water, and you deal additional damage when wet."_
 
 **Ability 1**:
@@ -74,30 +74,30 @@ _"Your legs move much faster when in water, and you deal additional damage when 
 ***
 
 
-# **Pincers**
+# [**Pincers**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/pincers.json)
 _"Melee weapons are half as effective because you have pincers instead of hands. You deal more damage with your pincers."_
 
 **Ability 1**:
 - Value of 6 added to attack damage (default is 2)
   - **Conditions**:
   - Must _**NOT**_ have item in mainhand slot: 
-    - With `forge:tools` tag (if using Forge)
-    - With `c:tools` tag (if using Fabric)
+    - With ['forge:tools'](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18.1/src/main/resources/data/forge/tags/items/tools.json) tag (if using Forge)
+    - With ['c:tools'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/c/tags/items/tools.json) tag (if using Fabric)
     - In other words, any tool/weapon
 
 **Ability 2**:
 - 50% less damage dealt
   - **Conditions**:
   - Must have item in mainhand slot:
-    - With `forge:tools` tag (if using Forge)
-    - With `c:tools` tag (if using Fabric)
+    - With ['forge:tools'](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18.1/src/main/resources/data/forge/tags/items/tools.json) tag (if using Forge)
+    - With ['c:tools'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/c/tags/items/tools.json) tag (if using Fabric)
     - In other words, any tool/weapon
 
 
 ***
 
 
-# **Shell**
+# [**Shell**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/shell.json)
 _"Your have a natural layer of armour."_
 
 Value of 6 added to armor (3 bars)
@@ -106,7 +106,7 @@ Value of 6 added to armor (3 bars)
 ***
 
 
-# **Crustacean Gills**
+# [**Crustacean Gills**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/crustacean_gills.json)
 _"You have a much higher oxygen capacity, but you require moisture to breathe. You lose your breathe in very hot climates, including the Nether. Four levels of Fire Protection will allow you to remain cool and maintain moisture."_
 
 **Ability 1**:
@@ -129,7 +129,7 @@ _"You have a much higher oxygen capacity, but you require moisture to breathe. Y
 ***
 
 
-# **Crawler**
+# [**Crawler**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/crawler.json)
 _"You descend down to the water you until stand on and walk on its floor, but move quite fast while walking. You can occasionally muster the strength to swim for a brief period of time."_
 
 **Ability 1**:
@@ -161,7 +161,7 @@ _"You may break blocks underwater as others do on land."_
 ***
 
 
-# **Seagrass Appetite**
+# [**Seagrass Appetite**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/beach_crab/seagrass_appetite.json)
 _"You find seagrass absolutely delicious!"_
 
 - Seagrass becomes edible
