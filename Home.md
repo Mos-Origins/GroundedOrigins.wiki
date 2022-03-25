@@ -37,6 +37,3 @@ Mod-pack authors can add to the tags I've created for further compatibility. You
 - `grounded_origins:moth/soul_lights`
   - Add more Soul-related lighting blocks to this tag
   - Used by the Moth origin
-- `grounded_origins:penguin/happy_blocks`
-  - Add more blocks you think a penguin should be able to walk on without a speed decrease. Icy and snowy blocks should be added.
-  - Used by the Penguin origin
