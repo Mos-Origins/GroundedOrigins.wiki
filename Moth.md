@@ -7,6 +7,8 @@
 # **Description/Overview**
 _Small, fuzzy, flying insects with an odd appetite for natural fibers and an infatuation with lamps and lights._
 
+As of v1.1.1 on Forge, both the Pollinator and Phototactic powers have been temporarily disabled. More information in the patch notes.
+
 
 ***
 
@@ -55,8 +57,8 @@ _"Every 25 seconds, you are able to launch yourself 10-20 blocks upwards."_
 ***
 
 
-# [**Pollenator**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/pollenator.json)
-_"Having 15 flowers within 20 blocks will make you far more resilient, and allow you to bonemeal the block you're looking at, as long as you aren't exposed to sunlight.\nFlower forests make you stronger."_
+# [**Pollinator**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/pollinator.json) (TEMPORARILY DISABLED ON FORGE)
+_"Having 15 flowers within 20 blocks will make you far more resilient, and allow you to bonemeal the block you're looking at, as long as you aren't exposed to sunlight. Flower forests make you stronger."_
 
 **Ability 1:**
 - You gain a Resistance III effect
@@ -171,7 +173,7 @@ You take 2x more damage from:
 ***
 
 
-# [**Phototactic**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/phototactic.json)
+# [**Phototactic**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/phototactic.json) (TEMPORARILY DISABLED ON FORGE)
 _"Your infatuation with light has led you to evolve varied effects when around Lanterns, Glowstone, Soul-lights, Sea Lanterns, and Pumpkin-lights for a long period of time, as long as you aren't in sunlight."_
 
 You can gain varying buffs around different light sources. The buffs can stack up to 1 minute in duration.
