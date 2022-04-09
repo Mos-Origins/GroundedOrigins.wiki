@@ -69,7 +69,7 @@ _"You have 8 hearts."_
 
 
 # [**Springed Step**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/springed_step.json)
-_"Your natural elasticity allows for a higher jump while taking longer strides."_
+_"Your natural elasticity allows for a higher jump while galloping."_
 
 You can jump a bit over two blocks while sprinting.
 
@@ -77,7 +77,7 @@ You can jump a bit over two blocks while sprinting.
 
 
 # [**Hooved Grace**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/deer/hooved_grace.json)
-_"Your hooves absorb the trauma of any great fall."_
+_"Your hooves absorb half the trauma of any fall."_
 
 - You take 50% less damage from:
   - Falling
