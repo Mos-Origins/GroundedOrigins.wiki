@@ -1,4 +1,3 @@
-# **Power-types & Conditions Documentation**
 This mod adds one new power type and entity condition so far! You can freely use them in whatever way you'd like. You can visit the [official Origins documentation](https://origins.readthedocs.io/en/latest/) if you don't know how to use whats documented here properly, or visit our [discord](https://discord.gg/sWVexFEWNZ)
 
 
