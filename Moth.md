@@ -7,8 +7,6 @@
 # **Description/Overview**
 _Small, fuzzy, flying insects with an odd appetite for natural fibers and an infatuation with lamps and lights._
 
-As of v1.1.1 on Forge, both the Pollinator and Phototactic powers have been temporarily disabled. More information in the patch notes.
-
 
 ***
 
@@ -57,11 +55,12 @@ _"Every 25 seconds, you are able to launch yourself 10-20 blocks upwards."_
 ***
 
 
-# [**Pollinator**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/pollinator.json) (TEMPORARILY DISABLED ON FORGE)
+# [**Pollinator**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/pollinator.json)
 _"Having 15 flowers within 20 blocks will make you far more resilient, and allow you to bonemeal the block you're looking at, as long as you aren't exposed to sunlight. Flower forests make you stronger."_
 
 **Ability 1:**
 - You gain a Resistance III effect
+- Stacks up to 2:00 mins
   - **Conditions:**
   - Must have 15 blocks in `minecraft:flowers` tag within 20-block radius (any flower, basically)
   - Must be in the 20-block radius for over 10 seconds
@@ -76,7 +75,7 @@ _"Having 15 flowers within 20 blocks will make you far more resilient, and allow
 
 **Ability 3:**
 - You gain Strength I when in a Flower Forest
-- Stacks up to 2:30 mins
+- Stacks up to 2:00 mins
 
 
 ***
@@ -173,10 +172,10 @@ You take 2x more damage from:
 ***
 
 
-# [**Phototactic**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/phototactic.json) (TEMPORARILY DISABLED ON FORGE)
+# [**Phototactic**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/phototactic.json)
 _"Your infatuation with light has led you to evolve varied effects when around Lanterns, Glowstone, Soul-lights, Sea Lanterns, and Pumpkin-lights for a long period of time, as long as you aren't in sunlight."_
 
-You can gain varying buffs around different light sources. The buffs can stack up to 1 minute in duration.
+You can gain varying buffs around different light sources. The buffs can stack up to 2:00 minutes.
 - **Conditions:**
 - You must be in a radius of 15 blocks from a light source
 - You must be in that radius for 15 seconds
@@ -220,6 +219,6 @@ _"Your vision is adapted to dark spaces, but you feel weaker when exposed to the
 
 **Ability 2:**
 - You get Weakness I
-- Can stay for up to 3 minutes
+- Stacks up to 3:00 minutes
   - **Conditions:**
   - Must be exposed to sunlight for over 10 seconds
