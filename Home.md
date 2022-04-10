@@ -14,20 +14,21 @@ Mod-pack authors can add to the tags I've created for further compatibility. You
 - `origins:ignore_diet`
   - Foods that should ignore dietary restrictions in Origins that have them
 - `origins:shields`
-  - Used by the [Unwieldy](https://github.com/Mos-Origins/GroundedOrigins/wiki/Beach-Crab#unwieldy) power for Beach Crabs
   - Shields
+  - Used by the [Unwieldy](https://github.com/Mos-Origins/GroundedOrigins/wiki/Beach-Crab#unwieldy) power for Beach Crabs
 - ['grounded_origins:deer/berry_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/deer/berry_foods.json)
-  - Used by the [Berry Good](https://github.com/Mos-Origins/GroundedOrigins/wiki/Deer#berry-good) power for Deers
   - Berries and berry related foods
+  - Used by the [Berry Good](https://github.com/Mos-Origins/GroundedOrigins/wiki/Deer#berry-good) power for Deers
 - ['grounded_origins:penguin/seafood'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/penguin/seafood.json)
-  - Used by the [Aquatic Diet](https://github.com/Mos-Origins/GroundedOrigins/wiki/Penguin#aquatic-diet) power for Penguins
   - Add more seafoods to this tag that should be edible to Penguins
+  - Used by the [Aquatic Diet](https://github.com/Mos-Origins/GroundedOrigins/wiki/Penguin#aquatic-diet) power for Penguins
 - ['grounded_origins:moth/fibrous_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/moth/fibrous_foods.json)
-  - Used in the [Fibrous Diet](https://github.com/Mos-Origins/GroundedOrigins/wiki/Moth#fibrous-diet) power
   - Add more foods that you want to be edible by Moths
-- ['c:tools' (FABRIC)](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/c/tags/items/tools.json) or ['forge:tools' (FORGE)](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18.1/src/main/resources/data/forge/tags/items/tools.json)
-  - Used in the [Pincers](https://github.com/Mos-Origins/GroundedOrigins/wiki/Beach-Crab#pincers) power for Beach Crabs
+  - Used in the [Fibrous Diet](https://github.com/Mos-Origins/GroundedOrigins/wiki/Moth#fibrous-diet) power
+- ['fabric:tools' (FABRIC)](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/fabric/tags/items/tools.json) or ['forge:tools' (FORGE)](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18.1/src/main/resources/data/forge/tags/items/tools.json)
   - Add more tools & weaposn to this tag
+  - Used in the [Pincers](https://github.com/Mos-Origins/GroundedOrigins/wiki/Beach-Crab#pincers) power for Beach Crabs
+
 
 **Block tags:**
 - ['grounded_origins:moth/glowstone_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/glowstone_lights.json)
