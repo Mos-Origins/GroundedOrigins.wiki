@@ -1,4 +1,4 @@
-![](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/.github/assets/penguin_icon_large.png?raw=true)
+![](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/.github/assets/penguin_icon_large.png?raw=true)
 
 
 ***
@@ -11,7 +11,7 @@ _A group of little furry birds that enjoy the ice, snow, and the murder of fish!
 ***
 
 
-# [**Happy Feet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/happy_feet.json)
+# [**Happy Feet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/happy_feet.json)
 _"You're a 0.25 blocks shorter than a human. Your flightless wings provide more attack speed, but less reach."_
 
 **Ability 1:**
@@ -27,19 +27,19 @@ _"You're a 0.25 blocks shorter than a human. Your flightless wings provide more 
 ***
 
 
-# [**Aquatic Diet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/aquatic_diet.json)
+# [**Aquatic Diet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/aquatic_diet.json)
 _"You can only eat seafood, and it sustains you much farther."_
 
 - You can only eat certain foods
-  - Only foods in the ['grounded_origins:penguin/seafood'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/penguin/seafood.json) and `origins:ignore_diet` tags are edible
-- Foods in the ['grounded_origins:penguin/seafood'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/penguin/seafood.json) tag will incur no potion effects, positive or negative
+  - Only foods in the ['grounded_origins:penguin/seafood'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/items/penguin/seafood.json) and `origins:ignore_diet` tags are edible
+- Foods in the ['grounded_origins:penguin/seafood'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/items/penguin/seafood.json) tag will incur no potion effects, positive or negative
 - Eating Pufferfish applies the Waterbreathing effect for 3 minutes
 
 
 ***
 
 
-# [**Aquatic Lunge**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/aquatic_lunge.json)
+# [**Aquatic Lunge**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/aquatic_lunge.json)
 _"Every 10 seconds, you are able to perform an underwater lunge."_
 
 You're able "boost" yourself in the direction you're facing
@@ -52,7 +52,7 @@ You're able "boost" yourself in the direction you're facing
 ***
 
 
-# [**Belly Sledding**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/belly_sledding.json)
+# [**Belly Sledding**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/belly_sledding.json)
 _"Your belly is frictionless in colder environments, allowing you to flop onto your belly and slide!"_
 
 You can "slide" (it's swimming, technically) on land
@@ -74,7 +74,7 @@ _"You have 3 less hearts of health than humans."_
 ***
 
 
-# [**Cold Embrace**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/cold_embrace.json)
+# [**Cold Embrace**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/cold_embrace.json)
 _"You're quite resistant in snowy biomes, but weaker and slower the warmer the biome. 4-8 levels of Fire Protecion will grant you safe passage through any biome."_
 
 You gain varying buffs/de-buffs. Buffs in colder biomes, de-buffs in warmer biomes.
@@ -103,7 +103,7 @@ Weakness II & Slowness II:
 ***
 
 
-# [**Fish Hunter**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/fish_hunter.json)
+# [**Fish Hunter**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/fish_hunter.json)
 _"You have an exceptionally high oxygen capacity, and deal far more damage while underwater."_
 
 While underwater:
@@ -114,7 +114,7 @@ While underwater:
 ***
 
 
-# [**Fuzzy Fur**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/fuzzy_fur.json)
+# [**Fuzzy Fur**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/fuzzy_fur.json)
 _"The Nether sets your fur aflame, unless wearing eight levels total of Fire Protection armor. You take double the damage from fire-based sources, unless wearing four levels of Fire Protection."_
 
 **Ability 1:**
@@ -135,7 +135,7 @@ You take 2x more damage from:
 ***
 
 
-# [**Webbed Feet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/penguin/webbed_feet.json)
+# [**Webbed Feet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/penguin/webbed_feet.json)
 _"You can swim much faster and take less damage from a fall, but move slower when not in a very cold biome. Alternatively, you can equip Frost Walker boots to maintain the same speed regardless of biome."_
 
 **Ability 1:**
