@@ -1,4 +1,4 @@
-![](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/.github/assets/moth_icon_large.png?raw=true)
+![](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/.github/assets/moth_icon_large.png?raw=true)
 
 
 ***
@@ -11,7 +11,7 @@ _Small, fuzzy, flying insects with an odd appetite for natural fibers and an inf
 ***
 
 
-# [**Insect**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/insect.json)
+# [**Insect**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/insect.json)
 _"You are 4 times smaller than a regular human. You have 25% less attack/build range. You have 4 hearts, but your body is incredbily light, allowing you take a fall or collision from any height"_
 
 **Ability 1:**
@@ -33,7 +33,7 @@ _"You are 4 times smaller than a regular human. You have 25% less attack/build r
 ***
 
 
-# [**Winged**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/winged.json)
+# [**Winged**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/winged.json)
 _"You're capable of flight, but chest-plates cover up your wings entirely."_
 
 - You always have Elytra wings & flight
@@ -44,7 +44,7 @@ _"You're capable of flight, but chest-plates cover up your wings entirely."_
 ***
 
 
-# [**Flutter**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/flutter.json)
+# [**Flutter**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/flutter.json)
 _"Every 25 seconds, you are able to launch yourself 10-20 blocks upwards."_
 
 - You can launch yourself upwards
@@ -55,7 +55,7 @@ _"Every 25 seconds, you are able to launch yourself 10-20 blocks upwards."_
 ***
 
 
-# [**Pollinator**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/pollinator.json)
+# [**Pollinator**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/pollinator.json)
 _"Having 15 flowers within 20 blocks will make you far more resilient, and allow you to bonemeal the block you're looking at, as long as you aren't exposed to sunlight. Flower forests make you stronger."_
 
 **Ability 1:**
@@ -81,10 +81,10 @@ _"Having 15 flowers within 20 blocks will make you far more resilient, and allow
 ***
 
 
-# [**Fibrous Diet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/fibrous_diet.json)
+# [**Fibrous Diet**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/fibrous_diet.json)
 _"You can only eat bits of leather, paper, books, string, and wool that you can "craft". You can also eat other highly fibrous foods."_
 
-- You're only able to eat items in the ['grounded_origins:moth/fibrous_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/items/moth/fibrous_foods.json) or `origins:ignore_diet` tags
+- You're only able to eat items in the ['grounded_origins:moth/fibrous_foods'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/items/moth/fibrous_foods.json) or `origins:ignore_diet` tags
   
 This mod adds four new edible and craftable items to the game for this Origin to consume with this ability:
 - **Flower Stamens**
@@ -114,7 +114,7 @@ This mod adds four new edible and craftable items to the game for this Origin to
 ***
 
 
-# [**Nectar Production**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/nectar_production.json)
+# [**Nectar Production**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/nectar_production.json)
 _"You can drink nectar by consuming Flower Stamens. Nectar is highly nutritious and boosts your health."_
 
 Flower Stamens provide extra bonuses:
@@ -128,7 +128,7 @@ Flower Stamens provide extra bonuses:
 ***
 
 
-# [**Four Arms**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/four_arms.json)
+# [**Four Arms**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/four_arms.json)
 _"You are able to climb vertical surfaces."_
 
 - You can climb any surface
@@ -138,7 +138,7 @@ _"You are able to climb vertical surfaces."_
 ***
 
 
-# [**Water Vulnerability**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/water_vulnerability.json)
+# [**Water Vulnerability**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/water_vulnerability.json)
 _"You recieve damage over time while in water. Contact with water slows you down significantly due to your fluff and disables your flight. You can negate these effects using Water Protection enchantments."_
 
 **Ability 1:**
@@ -160,7 +160,7 @@ _"You recieve damage over time while in water. Contact with water slows you down
 ***
 
 
-# [**Flammable**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/flammable.json)
+# [**Flammable**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/flammable.json)
 _"Your fluff causes you to take 50% more damage from heat-based sources."_
 
 You take 2x more damage from:
@@ -172,7 +172,7 @@ You take 2x more damage from:
 ***
 
 
-# [**Phototactic**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/phototactic.json)
+# [**Phototactic**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/phototactic.json)
 _"Your infatuation with light has led you to evolve varied effects when around Lanterns, Glowstone, Soul-lights, Sea Lanterns, and Pumpkin-lights for a long period of time, as long as you aren't in sunlight."_
 
 You can gain varying buffs around different light sources. The buffs can stack up to 2:00 minutes.
@@ -183,34 +183,34 @@ You can gain varying buffs around different light sources. The buffs can stack u
 
 **Lanterns:**
 - Regeneration I
-- Block must be in ['grounded_origins:moth/lanterns'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/lanterns.json) tag
+- Block must be in ['grounded_origins:moth/lanterns'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/blocks/moth/lanterns.json) tag
 - (Lanterns & Redstone Lamps)
 
 **Glowstone:**
 - Slow Falling
-- Block must be in ['grounded_origins:moth/glowstone_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/glowstone_lights.json) tag
+- Block must be in ['grounded_origins:moth/glowstone_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/blocks/moth/glowstone_lights.json) tag
 - (Glowstone, Shroomlight)
 
 **Pumpkins:**
 - Resistance I
-- Block must be in ['grounded_origins:moth/pumpkin_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/pumpkin_lights.json) tag
+- Block must be in ['grounded_origins:moth/pumpkin_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/blocks/moth/pumpkin_lights.json) tag
 - (Jack O' Lantern)
 
 **Soul Lights:**
 - Haste I
-- Block must be in ['grounded_origins:moth/soul_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/soul_lights.json) tag
+- Block must be in ['grounded_origins:moth/soul_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/blocks/moth/soul_lights.json) tag
 - (Soul Lantern, Soul Torch, Soul Campfire)
 
 **Sea Lanterns:**
 - Dolphins Grace
-- Block must be in ['grounded_origins:moth/sea_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/tags/blocks/moth/sea_lights.json) tag
+- Block must be in ['grounded_origins:moth/sea_lights'](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/tags/blocks/moth/sea_lights.json) tag
 - (Sea Lanterns)
 
 
 ***
 
 
-# [**Nocturnal**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18.1/src/main/resources/data/grounded_origins/powers/moth/nocturnal.json)
+# [**Nocturnal**](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/src/main/resources/data/grounded_origins/powers/moth/nocturnal.json)
 _"Your vision is adapted to dark spaces, but you feel weaker when exposed to the sun."_
 
 **Ability 1:**
