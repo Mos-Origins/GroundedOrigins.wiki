@@ -1,4 +1,6 @@
-![](https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/.github/assets/beach_crab_icon_large.png?raw=true)
+<p align="center">
+  <img src="https://github.com/Mos-Origins/GroundedOrigins/blob/fabric/1.18/.github/assets/beach_crab_icon_large.png?raw=true"/>
+</p>
 
 ***
 
