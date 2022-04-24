@@ -63,7 +63,7 @@ Here's how the condition should look like:
 ## **My Usage/More Examples**
 This is used for the Moth origin from v1.1.2 and onwards on the Forge version of this mod, because of the intense lag you'd experience with the `block_in_radius` condition in the Origins Forge port.
 
-This is used as a power in `block_lookup` [here](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18.1/src/main/resources/data/grounded_origins/powers/moth/block_lookup.json), and as a condition in [Phototactic](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18.1/src/main/resources/data/grounded_origins/powers/moth/phototactic.json#L22) and [Pollinator](https://github.com/Mos-Origins/GroundedOrigins/blob/500df029d8b15e6b4db6bf76d135c44caf23ee3c/src/main/resources/data/grounded_origins/powers/moth/pollinator.json#L35)
+This is used as a power in `block_lookup` [here](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18/src/main/resources/data/grounded_origins/powers/moth/block_lookup.json), and as a condition in [Phototactic](https://github.com/Mos-Origins/GroundedOrigins/blob/forge/1.18/src/main/resources/data/grounded_origins/powers/moth/phototactic.json#L22) and [Pollinator](https://github.com/Mos-Origins/GroundedOrigins/blob/500df029d8b15e6b4db6bf76d135c44caf23ee3c/src/main/resources/data/grounded_origins/powers/moth/pollinator.json#L35)
 
 
 ***
