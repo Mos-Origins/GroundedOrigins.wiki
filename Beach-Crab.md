@@ -35,8 +35,6 @@ _"Play the song of your people, and rave for your valor!"_
 - Cooldown of 20 mins
 - Radius of 10 blocks
 - Fully summoned after 49 seconds
-
-**Ability 2**:
 - Plays [a Crab Rave note-block cover](https://www.youtube.com/watch?v=F-aarfVaHbk&t)
   - **Conditions**:
   - Must be in "Beach" or "Snowy Beach" biomes
