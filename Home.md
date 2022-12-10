@@ -123,9 +123,9 @@ Tags are a vanilla-Minecraft concept. They're quite easy to understand, so this 
 - `values` is an "array", or in simpler terms, a list, of all items within the tag. Since we're setting `replace` to false, we're adding new items into the list. We can ignore the items already in the list.
   - Notice that mod-added items need the Mod ID specified before the item, where as items added by Minecraft don't.
 
-1. Create a new file: `fibrous_foods.json`. It's important that it follows the exact same file-path and name as the original file. The file-path, again, was `data/grounded_origins/tags/items/moth/`.
-2. Open the file and create the `replace` field, then set it to `false` like you saw above.
-3. Create the `values` array and add to it. This is where you'll add the items into the tag. To add items, you'll need to add their Item ID, which you can find by pressing F3 + H in-game and hovering over the item. I've chosen the Cabbage and Cabbage Leaf items from the Farmers Delight mod, which have the `farmersdelight:cabbage` and `farmersdelight:cabbage_leaf` Item IDs respectfully.
+3. Create a new file: `fibrous_foods.json`. It's important that it follows the exact same file-path and name as the original file. The file-path, again, was `data/grounded_origins/tags/items/moth/`.
+4. Open the file and create the `replace` field, then set it to `false` like you saw above.
+5. Create the `values` array and add to it. This is where you'll add the items into the tag. To add items, you'll need to add their Item ID, which you can find by pressing F3 + H in-game and hovering over the item. I've chosen the Cabbage and Cabbage Leaf items from the Farmers Delight mod, which have the `farmersdelight:cabbage` and `farmersdelight:cabbage_leaf` Item IDs respectfully.
 
 This was my final result:
 ```json
@@ -137,8 +137,8 @@ This was my final result:
     ]
 }
 ```
-7. Use the /reload command (this will make your game load and lag behind for at most 30-60 seconds)
-8. Check if your item now has the tag! You'll need Roughly Enough Items or (Just Enough Items if you're on Forge) to do this. Press F3 + H, and then hold the Shift key over the item you want to check. I was able to see the tag's ID under the Item ID as `#grounded_origins:moth/fibrous_foods`. The "#" just indicates that it's a tag.
+6. Use the /reload command (this will make your game load and lag behind for at most 30-60 seconds)
+7. Check if your item now has the tag! You'll need Roughly Enough Items or (Just Enough Items if you're on Forge) to do this. Press F3 + H, and then hold the Shift key over the item you want to check. I was able to see the tag's ID under the Item ID as `#grounded_origins:moth/fibrous_foods`. The "#" just indicates that it's a tag.
 
 If you had any problems with getting this to work:
 - Read your latest.log (found in `.minecraft/logs/latest.log`) for the error, if any
